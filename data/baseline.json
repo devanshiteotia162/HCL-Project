@@ -1,0 +1,17 @@
+{
+  "files": {
+    "sample1.txt": {
+      "hash": "b6e93a9bacf799f239d7999d3755777ca5e99353ba15cc6e673cfb1f24f6a203",
+      "size": 383,
+      "modified": "2026-12-13T17:03:05+00:00",
+      "baseline_at": "2026-12-13T17:03:05+00:00"
+    },
+    "sample2.txt": {
+      "hash": "1650400ca49996472aeda658531b07aaf00d178e3fe90c7d1bbafc19aef3f3fe",
+      "size": 309,
+      "modified": "2026-12-13T17:03:05+00:00",
+      "baseline_at": "2026-12-13T17:03:05+00:00"
+    }
+  },
+  "updated_at": "2026-12-13T17:03:05+00:00"
+}

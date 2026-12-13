@@ -1,0 +1,12 @@
+LAB FILE INTEGRITY DEMO - SAMPLE 2
+=================================
+Course: Cybersecurity Laboratory
+Exercise: Cryptographic hash comparison
+
+Checklist:
+1. Generate a baseline hash.
+2. Modify one line.
+3. Scan again and observe the MODIFIED status.
+4. Classify the change and add a remark.
+
+Status: ORIGINAL

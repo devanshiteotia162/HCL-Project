@@ -1,0 +1,11 @@
+LAB FILE INTEGRITY DEMO - SAMPLE 1
+=================================
+Project: File Integrity Verification System
+Purpose: Demonstrate a clean, unmodified baseline file.
+
+Experiment notes:
+- Record the SHA-256 hash before sharing this file.
+- Any single-character edit will change the hash completely.
+- Use the Streamlit app to verify this file after modification.
+
+Status: ORIGINAL
